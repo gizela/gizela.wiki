@@ -1,1 +1,1 @@
-Welcome to the gizela wiki!
+[Notes in czech](https://github.com/gizela/gizela/wiki/_preview)
