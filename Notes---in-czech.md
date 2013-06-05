@@ -1,3 +1,18 @@
-# gizela.adj.local
+##  gizela.adj.local
 třídy pro data z vyrovnání lokální geodetické sítě
-## geodetické body 
+###  geodetické body
+* PointBase: základní třída (id)
+* PointLocal: souřadnice (x, y, z, status)
+* PointLocalCovMat: bod s kovarianční maticí
+
+### seznamy souřadnic
+* PointList: seznam souřadnic výše uvedených bodů, je možné definovat společnou kovarianční matici
+* PointListEpoch: seznam souřadnic bodů v epochách (opakovaně měřené body) s kovarianční maticí
+
+### třídy pro uložení celé sítě (sítě měřené v epochách)
+* NetworkAdj: vyrovnaná síť. Používá **PointList**.
+* NetworkAdjEpoch: vyrovnaná síť v několika epochách. Používá **PointListEpoch**.
+
+
+## import.gama-local
+* GamaLocalAdjParser: parser xml výstupu z gama-local v.0.5. Používá třídu **NetworkAdj**
