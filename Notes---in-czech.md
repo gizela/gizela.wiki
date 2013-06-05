@@ -1,5 +1,5 @@
 ## Struktura tříd v projektu
-###  gizela.adj.local
+###  Adresář: gizela.adj.local
 třídy pro data z vyrovnání lokální geodetické sítě
 ####  geodetické body
 * PointBase: základní třída (id)
@@ -15,5 +15,5 @@ třídy pro data z vyrovnání lokální geodetické sítě
 * NetworkAdjEpoch: vyrovnaná síť v několika epochách. Používá **PointListEpoch**.
 
 
-### import.gama-local
+### Adresář: import.gama-local
 * GamaLocalAdjParser: parser xml výstupu z gama-local v.0.5. Používá třídu **NetworkAdj**
