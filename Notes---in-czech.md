@@ -4,7 +4,7 @@ třídy pro data z vyrovnání lokální geodetické sítě
 ####  geodetické body
 * **PointBase**: základní třída (id)
 * **PointLocal**: souřadnice (x, y, z, status)
-* **PointLocalCovMat**: bod s kovarianční maticí
+* **PointLocalCovMat**: bod s kovarianční maticí. Kovarianční matice je numpy.array, kde se využívá pouze horní trojúhelník.
 
 #### seznamy souřadnic
 * **PointList**: seznam souřadnic výše uvedených bodů, je možné definovat společnou kovarianční matici
