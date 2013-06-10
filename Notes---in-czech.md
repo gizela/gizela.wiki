@@ -7,8 +7,9 @@ třídy pro data z vyrovnání lokální geodetické sítě
 * **PointLocalCovMat**: bod s kovarianční maticí. Kovarianční matice je _numpy.array_, kde se využívá pouze horní trojúhelník. 
 
 #### seznamy souřadnic
-* **PointList**: seznam souřadnic výše uvedených bodů, je možné definovat společnou kovarianční matici
-* **PointListEpoch**: seznam souřadnic bodů v epochách (opakovaně měřené body) s kovarianční maticí
+* **PointList**: seznam souřadnic výše uvedených bodů
+* **PointListCovMat**: seznam souřadnic se společnou kovarianční maticí
+* **PointListCovMatEpoch**: seznam souřadnic bodů v epochách (opakovaně měřené body) s kovarianční maticí
 
 #### třídy pro uložení celé sítě (sítě měřené v epochách)
 * **NetworkAdj**: vyrovnaná síť. Používá **PointList**.
