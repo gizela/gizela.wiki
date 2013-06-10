@@ -9,11 +9,11 @@ třídy pro data z vyrovnání lokální geodetické sítě
 #### seznamy souřadnic
 * **PointList**: seznam souřadnic výše uvedených bodů
 * **PointListCovMat**: seznam souřadnic se společnou kovarianční maticí
-* **PointListCovMatEpoch**: seznam souřadnic bodů v epochách (opakovaně měřené body) s kovarianční maticí
+* **PointListEpoch**: seznam souřadnic bodů v epochách (opakovaně měřené body) s kovarianční maticí
 
 #### třídy pro uložení celé sítě (sítě měřené v epochách)
 * **NetworkAdj**: vyrovnaná síť. Používá **PointListCovMat**.
-* **NetworkAdjEpoch**: vyrovnaná síť v několika epochách. Používá **PointListCovMatEpoch**.
+* **NetworkAdjEpoch**: vyrovnaná síť v několika epochách. Používá **PointListEpoch**.
 
 
 ### Adresář: import.gama-local
