@@ -18,3 +18,7 @@ třídy pro data z vyrovnání lokální geodetické sítě
 
 ### Adresář: import.gama-local
 * **GamaLocalAdjParser**: parser xml výstupu z gama-local v.0.5. Používá třídu **NetworkAdj**
+
+
+### Adresář: export.text
+* **PointLocalTextTable**: returns points in text table stored in **PointList** instance
