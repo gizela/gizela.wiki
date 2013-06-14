@@ -21,4 +21,4 @@ třídy pro data z vyrovnání lokální geodetické sítě
 
 
 ### Adresář: export.text
-* **PointLocalTextTable**: returns points in text table stored in **PointList** instance
+* **TextTable**: formátuje výstup do textových tabulek. Použité třídy: **PointList**, **PointListCovMat**, **PointListEpoch**
