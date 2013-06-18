@@ -21,7 +21,7 @@ třídy pro data z vyrovnání lokální geodetické sítě
 
 
 ### Adresář: export.text
-* **TextTable**: formátuje výstup do textových tabulek. Použité třídy: **PointList**, **PointListCovMat**, **PointListEpoch**
+* **TextTable**: formátuje výstup do textových tabulek. Použité třídy: **PointList**, **PointListCovMat**, **PointListEpoch**. 
 <pre>
 # textový výstup do tabulek
 textTable = TextTable()
