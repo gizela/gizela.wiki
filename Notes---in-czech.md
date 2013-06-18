@@ -30,4 +30,6 @@ textTable = TextTable(PL)
 textTable.write(FILE)
 # tisk tabulky na standartní výstup
 textTable.write()
+# tisk tabulky stylem jiným než default
+textTable.write(style='alternativ')
 </pre>
